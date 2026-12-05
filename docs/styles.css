@@ -52,8 +52,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
   line-height: .95;
   letter-spacing: -1px;
 }
-.tag { margin: 0; font-size: 12px; line-height: 1.5; color: rgba(242, 244, 250, .9); max-width: 34em; }
-.tag b { display: block; font-family: var(--pix); font-weight: 600; font-size: 17px; letter-spacing: 1px; color: #fff; }
+.tag { margin: 0; font-size: 13px; line-height: 1.5; color: rgba(242, 244, 250, .9); max-width: 34em; }
 
 .chrome {
   background: linear-gradient(180deg, #ffffff 0%, #e3e9f3 24%, #8c97ab 46%, #1d2333 51%, #b6c4da 58%, #ffffff 76%, #7d889e 100%);
